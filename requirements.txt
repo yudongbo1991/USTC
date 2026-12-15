@@ -1,0 +1,3 @@
+numpy==1.24.3
+scipy==1.15.3
+cupy-cuda12x==13.6.0
